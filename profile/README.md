@@ -34,4 +34,6 @@ Traditional IP checkers assign arbitrary "risk scores" (e.g. `42% fraud`) withou
 - **Telegram Bot (Instant IP Check & Support)**: https://t.me/ipfp_io_bot (@ipfp_io_bot)
 - **Live platform**: [https://ipfp.io](https://ipfp.io) (available in 8 languages: EN / 中文 / 日本語 / 한국어 / ES / RU / PT / VI)
 
-- **Open-Source CLI Companion**: https://github.com/ipfpio/ipfp-check (zero-dependency \ipfp_check.py\ & \curl ipfp.io\)
+- **Open-Source Browser Extension (Chrome & Firefox, Zero Permissions)**: https://github.com/ipfpio/ipfp-browser-ext
+- **Open-Source CLI Companion**: https://github.com/ipfpio/ipfp-check (zero-dependency `ipfp_check.py` & `curl https://ipfp.io`)
+- **Embeddable Live ASN Badges**: [![AS7922](https://ipfp.io/badge/AS7922.svg)](https://ipfp.io/en/asn/7922)
